@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "node",
+      "args": ["/home/jetson/godot-mcp/build/index.js"],
+      "env": {
+        "DEBUG": "false",
+        "READ_ONLY_MODE": "false",
+        "GODOT_PATH": "/usr/local/bin/godot"
+      }
+    }
+  }
+}

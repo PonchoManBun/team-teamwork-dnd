@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tilesets/sprites/terrain_atlas.png" id="1_qhipx"]
+[ext_resource type="Texture2D" path="res://assets/characters/tiefling_warlock/spritesheet.png" id="2_hj8f1"]
+[ext_resource type="Texture2D" path="res://assets/characters/small_char_002803/spritesheet.png" id="3_yrqhp"]
+[ext_resource type="Texture2D" path="res://assets/characters/large_char_002813/spritesheet.png" id="4_qmil1"]
+[ext_resource type="Texture2D" path="res://assets/characters/medium_char_002900/spritesheet.png" id="5_f4vp2"]
+[ext_resource type="Texture2D" path="res://assets/effects/purple_vortex_01.png" id="6_xvrtx"]
+
+[node name="root" type="Node2D" unique_id=722963213]
+
+[node name="TerrainAtlas" type="Sprite2D" parent="." unique_id=1137564815]
+texture = ExtResource("1_qhipx")
+
+[node name="Tiefling" type="Sprite2D" parent="." unique_id=632188378]
+texture = ExtResource("2_hj8f1")
+
+[node name="Goblins" type="Sprite2D" parent="." unique_id=1738200946]
+texture = ExtResource("3_yrqhp")
+
+[node name="Ogre" type="Sprite2D" parent="." unique_id=950069935]
+texture = ExtResource("4_qmil1")
+
+[node name="Dwarf" type="Sprite2D" parent="." unique_id=1203571049]
+texture = ExtResource("5_f4vp2")
+
+[node name="Effects" type="Sprite2D" parent="." unique_id=715540181]
+texture = ExtResource("6_xvrtx")

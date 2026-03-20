@@ -1,0 +1,91 @@
+{
+  "tileSize": 16,
+  "atlasSize": [
+    256,
+    320
+  ],
+  "cols": 16,
+  "rows": 20,
+  "mapping": {
+    "STONE": {
+      "block_index": 0,
+      "tiletype_index": 15
+    },
+    "SNOW": {
+      "block_index": 1,
+      "tiletype_index": 18
+    },
+    "GRASS": {
+      "block_index": 2,
+      "tiletype_index": 10
+    },
+    "SAND": {
+      "block_index": 3,
+      "tiletype_index": 4
+    },
+    "DIRT": {
+      "block_index": 4,
+      "tiletype_index": 7
+    },
+    "DEEP_WATER": {
+      "block_index": 6,
+      "tiletype_index": 0
+    },
+    "MOUNTAIN": {
+      "block_index": 7,
+      "tiletype_index": 17
+    },
+    "MUD": {
+      "block_index": 8,
+      "tiletype_index": 5
+    },
+    "CLAY": {
+      "block_index": 9,
+      "tiletype_index": 6
+    },
+    "FARMLAND": {
+      "block_index": 10,
+      "tiletype_index": 8
+    },
+    "WATER": {
+      "block_index": 11,
+      "tiletype_index": 1
+    },
+    "RUBBLE": {
+      "block_index": 12,
+      "tiletype_index": 16
+    },
+    "GRAVEL": {
+      "block_index": 13,
+      "tiletype_index": 9
+    },
+    "FOREST_FLOOR": {
+      "block_index": 14,
+      "tiletype_index": 13
+    },
+    "ICE": {
+      "block_index": 15,
+      "tiletype_index": 3
+    },
+    "TALL_GRASS": {
+      "block_index": 16,
+      "tiletype_index": 11
+    },
+    "UNDERGROWTH": {
+      "block_index": 17,
+      "tiletype_index": 12
+    },
+    "SWAMP_WATER": {
+      "block_index": 18,
+      "tiletype_index": 2
+    },
+    "DENSE_FOREST": {
+      "block_index": 19,
+      "tiletype_index": 14
+    },
+    "LAVA": {
+      "block_index": 20,
+      "tiletype_index": 19
+    }
+  }
+}

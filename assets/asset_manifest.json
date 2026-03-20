@@ -1,0 +1,4300 @@
+{
+  "version": 1,
+  "batches_processed": [
+    "batch-1",
+    "batch-2"
+  ],
+  "terrain": {
+    "types_populated": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "atlas_path": "/home/jetson/team-teamwork-dnd/assets/tilesets/sprites/terrain_atlas.png"
+  },
+  "characters": {
+    "tiefling_warlock": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/tiefling_warlock/spritesheet.png",
+      "cell_size": [
+        32,
+        48
+      ],
+      "size_class": "medium",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002803": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002803/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 5,
+          "fps": 4
+        }
+      }
+    },
+    "large_char_002813": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/large_char_002813/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002820": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002820/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 2,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002830": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002830/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 3,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 4,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002840": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002840/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 3,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002849": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002849/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "medium_char_002900": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/medium_char_002900/spritesheet.png",
+      "cell_size": [
+        32,
+        48
+      ],
+      "size_class": "medium",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "small_char_002906": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/small_char_002906/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 3,
+          "fps": 4
+        }
+      }
+    },
+    "dwarf": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/dwarf/spritesheet.png",
+      "cell_size": [
+        24,
+        32
+      ],
+      "size_class": "small",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 10,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 10,
+          "fps": 4
+        }
+      }
+    },
+    "elf": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/elf/spritesheet.png",
+      "cell_size": [
+        32,
+        48
+      ],
+      "size_class": "medium",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        }
+      }
+    },
+    "ogre": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/ogre/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 10,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 8,
+          "fps": 4
+        }
+      }
+    },
+    "tiefling": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/tiefling/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 6,
+          "fps": 4
+        }
+      }
+    },
+    "human_fighter": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/human_fighter/spritesheet.png",
+      "cell_size": [
+        32,
+        48
+      ],
+      "size_class": "medium",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "char_061038": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061038/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 9,
+          "fps": 4
+        }
+      }
+    },
+    "char_061058": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061058/spritesheet.png",
+      "cell_size": [
+        32,
+        48
+      ],
+      "size_class": "medium",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 1,
+          "fps": 4
+        }
+      }
+    },
+    "char_061108": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061108/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 2,
+          "fps": 4
+        }
+      }
+    },
+    "char_061344": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061344/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 2,
+          "fps": 4
+        }
+      }
+    },
+    "char_061358": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061358/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 2,
+          "fps": 4
+        }
+      }
+    },
+    "char_061234": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061234/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 6,
+          "fps": 4
+        }
+      }
+    },
+    "char_061255": {
+      "spritesheet": "/home/jetson/team-teamwork-dnd/assets/characters/char_061255/spritesheet.png",
+      "cell_size": [
+        48,
+        64
+      ],
+      "size_class": "large",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 2,
+          "fps": 4
+        },
+        "attack": {
+          "row": 1,
+          "frames": 5,
+          "fps": 4
+        }
+      }
+    }
+  },
+  "props": {
+    "natural_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_01.png",
+      "category": "natural",
+      "size": [
+        237,
+        232
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_02.png",
+      "category": "natural",
+      "size": [
+        60,
+        31
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_03.png",
+      "category": "natural",
+      "size": [
+        21,
+        85
+      ],
+      "footprint": [
+        1,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_04.png",
+      "category": "natural",
+      "size": [
+        16,
+        78
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_05.png",
+      "category": "natural",
+      "size": [
+        74,
+        38
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_06.png",
+      "category": "natural",
+      "size": [
+        78,
+        34
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_07.png",
+      "category": "natural",
+      "size": [
+        21,
+        85
+      ],
+      "footprint": [
+        1,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_08.png",
+      "category": "natural",
+      "size": [
+        22,
+        41
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "containers_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_01.png",
+      "category": "containers",
+      "size": [
+        59,
+        45
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "natural_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_09.png",
+      "category": "natural",
+      "size": [
+        21,
+        61
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "natural_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_10.png",
+      "category": "natural",
+      "size": [
+        71,
+        30
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "containers_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_02.png",
+      "category": "containers",
+      "size": [
+        49,
+        30
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_03.png",
+      "category": "containers",
+      "size": [
+        41,
+        38
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_04.png",
+      "category": "containers",
+      "size": [
+        85,
+        98
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "architecture_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/architecture_01.png",
+      "category": "architecture",
+      "size": [
+        21,
+        57
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "containers_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_05.png",
+      "category": "containers",
+      "size": [
+        46,
+        29
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "architecture_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/architecture_02.png",
+      "category": "architecture",
+      "size": [
+        43,
+        37
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "vegetation_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_01.png",
+      "category": "vegetation",
+      "size": [
+        24,
+        24
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "vegetation_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_02.png",
+      "category": "vegetation",
+      "size": [
+        29,
+        30
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "debris_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_01.png",
+      "category": "debris",
+      "size": [
+        5,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "vegetation_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_03.png",
+      "category": "vegetation",
+      "size": [
+        22,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "vegetation_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_04.png",
+      "category": "vegetation",
+      "size": [
+        21,
+        14
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "vegetation_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_05.png",
+      "category": "vegetation",
+      "size": [
+        15,
+        27
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "debris_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_02.png",
+      "category": "debris",
+      "size": [
+        7,
+        7
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_03.png",
+      "category": "debris",
+      "size": [
+        18,
+        12
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_04.png",
+      "category": "debris",
+      "size": [
+        11,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "vegetation_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_06.png",
+      "category": "vegetation",
+      "size": [
+        27,
+        24
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "vegetation_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_07.png",
+      "category": "vegetation",
+      "size": [
+        23,
+        14
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "debris_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_05.png",
+      "category": "debris",
+      "size": [
+        8,
+        7
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "vegetation_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_08.png",
+      "category": "vegetation",
+      "size": [
+        34,
+        34
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "architecture_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/architecture_03.png",
+      "category": "architecture",
+      "size": [
+        42,
+        14
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_06.png",
+      "category": "debris",
+      "size": [
+        14,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "vegetation_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/vegetation_09.png",
+      "category": "vegetation",
+      "size": [
+        22,
+        20
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "debris_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_07.png",
+      "category": "debris",
+      "size": [
+        7,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_08.png",
+      "category": "debris",
+      "size": [
+        10,
+        12
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_09.png",
+      "category": "debris",
+      "size": [
+        7,
+        6
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "natural_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_11.png",
+      "category": "natural",
+      "size": [
+        68,
+        80
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_10.png",
+      "category": "debris",
+      "size": [
+        10,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_11.png",
+      "category": "debris",
+      "size": [
+        10,
+        4
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_12.png",
+      "category": "debris",
+      "size": [
+        14,
+        8
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_13.png",
+      "category": "debris",
+      "size": [
+        10,
+        9
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_14.png",
+      "category": "debris",
+      "size": [
+        10,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "natural_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_12.png",
+      "category": "natural",
+      "size": [
+        69,
+        84
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_15.png",
+      "category": "debris",
+      "size": [
+        6,
+        13
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "containers_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_06.png",
+      "category": "containers",
+      "size": [
+        44,
+        47
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_07.png",
+      "category": "containers",
+      "size": [
+        23,
+        31
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_08.png",
+      "category": "containers",
+      "size": [
+        22,
+        29
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_09.png",
+      "category": "containers",
+      "size": [
+        22,
+        27
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "natural_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_13.png",
+      "category": "natural",
+      "size": [
+        2,
+        119
+      ],
+      "footprint": [
+        1,
+        4
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "containers_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_10.png",
+      "category": "containers",
+      "size": [
+        21,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_11.png",
+      "category": "containers",
+      "size": [
+        22,
+        21
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_12.png",
+      "category": "containers",
+      "size": [
+        20,
+        27
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "debris_16": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_16.png",
+      "category": "debris",
+      "size": [
+        18,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "containers_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_13.png",
+      "category": "containers",
+      "size": [
+        21,
+        16
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_14.png",
+      "category": "containers",
+      "size": [
+        21,
+        21
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_15.png",
+      "category": "containers",
+      "size": [
+        19,
+        16
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "debris_17": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_17.png",
+      "category": "debris",
+      "size": [
+        7,
+        6
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_18": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_18.png",
+      "category": "debris",
+      "size": [
+        12,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "containers_16": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_16.png",
+      "category": "containers",
+      "size": [
+        20,
+        18
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_17": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_17.png",
+      "category": "containers",
+      "size": [
+        21,
+        22
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "architecture_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/architecture_04.png",
+      "category": "architecture",
+      "size": [
+        21,
+        28
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_19": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_19.png",
+      "category": "debris",
+      "size": [
+        8,
+        5
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "containers_18": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_18.png",
+      "category": "containers",
+      "size": [
+        21,
+        23
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_19": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_19.png",
+      "category": "containers",
+      "size": [
+        21,
+        13
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "containers_20": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_20.png",
+      "category": "containers",
+      "size": [
+        22,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "natural_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_14.png",
+      "category": "natural",
+      "size": [
+        20,
+        17
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_20": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_20.png",
+      "category": "debris",
+      "size": [
+        17,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "natural_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/natural_15.png",
+      "category": "natural",
+      "size": [
+        13,
+        20
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_21": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_21.png",
+      "category": "debris",
+      "size": [
+        19,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_22": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_22.png",
+      "category": "debris",
+      "size": [
+        9,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_23": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_23.png",
+      "category": "debris",
+      "size": [
+        10,
+        9
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_24": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_24.png",
+      "category": "debris",
+      "size": [
+        16,
+        14
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "containers_21": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/containers_21.png",
+      "category": "containers",
+      "size": [
+        16,
+        16
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "debris_25": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_25.png",
+      "category": "debris",
+      "size": [
+        12,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_26": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_26.png",
+      "category": "debris",
+      "size": [
+        10,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "arch_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_01.png",
+      "category": "architecture",
+      "size": [
+        127,
+        156
+      ],
+      "footprint": [
+        8,
+        10
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_02.png",
+      "category": "architecture",
+      "size": [
+        21,
+        85
+      ],
+      "footprint": [
+        1,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_03.png",
+      "category": "architecture",
+      "size": [
+        16,
+        78
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_04.png",
+      "category": "architecture",
+      "size": [
+        139,
+        118
+      ],
+      "footprint": [
+        9,
+        7
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "wall_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/wall_05.png",
+      "category": "architecture",
+      "size": [
+        78,
+        34
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_06.png",
+      "category": "architecture",
+      "size": [
+        21,
+        85
+      ],
+      "footprint": [
+        1,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_07.png",
+      "category": "architecture",
+      "size": [
+        91,
+        60
+      ],
+      "footprint": [
+        6,
+        4
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "wall_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/wall_08.png",
+      "category": "architecture",
+      "size": [
+        71,
+        30
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_09.png",
+      "category": "architecture",
+      "size": [
+        87,
+        98
+      ],
+      "footprint": [
+        5,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_10.png",
+      "category": "architecture",
+      "size": [
+        87,
+        104
+      ],
+      "footprint": [
+        5,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_11.png",
+      "category": "architecture",
+      "size": [
+        46,
+        29
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_12.png",
+      "category": "architecture",
+      "size": [
+        43,
+        37
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_01.png",
+      "category": "vegetation",
+      "size": [
+        90,
+        103
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "plant_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/plant_01.png",
+      "category": "vegetation",
+      "size": [
+        82,
+        15
+      ],
+      "footprint": [
+        5,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "rock_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_01.png",
+      "category": "natural",
+      "size": [
+        12,
+        42
+      ],
+      "footprint": [
+        1,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "bush_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_01.png",
+      "category": "vegetation",
+      "size": [
+        38,
+        30
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_02.png",
+      "category": "vegetation",
+      "size": [
+        47,
+        47
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "rock_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_02.png",
+      "category": "natural",
+      "size": [
+        17,
+        17
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "plant_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/plant_02.png",
+      "category": "vegetation",
+      "size": [
+        24,
+        16
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "rock_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_03.png",
+      "category": "natural",
+      "size": [
+        15,
+        20
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_item_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_01.png",
+      "category": "debris",
+      "size": [
+        10,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "plant_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/plant_03.png",
+      "category": "vegetation",
+      "size": [
+        43,
+        11
+      ],
+      "footprint": [
+        3,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "rock_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_04.png",
+      "category": "natural",
+      "size": [
+        40,
+        29
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_item_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_02.png",
+      "category": "debris",
+      "size": [
+        11,
+        8
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "arch_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_13.png",
+      "category": "architecture",
+      "size": [
+        44,
+        45
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "barrel_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/barrel_01.png",
+      "category": "containers",
+      "size": [
+        23,
+        31
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "barrel_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/barrel_02.png",
+      "category": "containers",
+      "size": [
+        22,
+        29
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "barrel_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/barrel_03.png",
+      "category": "containers",
+      "size": [
+        22,
+        27
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_04.png",
+      "category": "containers",
+      "size": [
+        34,
+        34
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_05.png",
+      "category": "containers",
+      "size": [
+        33,
+        33
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "barrel_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/barrel_06.png",
+      "category": "containers",
+      "size": [
+        20,
+        27
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "debris_item_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_03.png",
+      "category": "debris",
+      "size": [
+        11,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "crate_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_07.png",
+      "category": "containers",
+      "size": [
+        21,
+        16
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_08.png",
+      "category": "containers",
+      "size": [
+        21,
+        21
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_09.png",
+      "category": "containers",
+      "size": [
+        19,
+        16
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "rock_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_05.png",
+      "category": "natural",
+      "size": [
+        34,
+        33
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_14.png",
+      "category": "architecture",
+      "size": [
+        21,
+        43
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "barrel_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/barrel_10.png",
+      "category": "containers",
+      "size": [
+        21,
+        28
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_11.png",
+      "category": "containers",
+      "size": [
+        21,
+        23
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_12.png",
+      "category": "containers",
+      "size": [
+        21,
+        13
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_13.png",
+      "category": "containers",
+      "size": [
+        22,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "rock_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/natural/rock_06.png",
+      "category": "natural",
+      "size": [
+        20,
+        17
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "crate_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_14.png",
+      "category": "containers",
+      "size": [
+        17,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "arch_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_15.png",
+      "category": "architecture",
+      "size": [
+        34,
+        40
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "crate_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_15.png",
+      "category": "containers",
+      "size": [
+        32,
+        33
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "debris_item_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_04.png",
+      "category": "debris",
+      "size": [
+        14,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "prop_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/props/prop_01.png",
+      "category": "props",
+      "size": [
+        92,
+        92
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "debris_item_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_05.png",
+      "category": "debris",
+      "size": [
+        8,
+        5
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_06.png",
+      "category": "debris",
+      "size": [
+        6,
+        6
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_07.png",
+      "category": "debris",
+      "size": [
+        7,
+        9
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_08.png",
+      "category": "debris",
+      "size": [
+        9,
+        3
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_09.png",
+      "category": "debris",
+      "size": [
+        7,
+        7
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_10.png",
+      "category": "debris",
+      "size": [
+        10,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_11.png",
+      "category": "debris",
+      "size": [
+        6,
+        6
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_12.png",
+      "category": "debris",
+      "size": [
+        5,
+        7
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_13.png",
+      "category": "debris",
+      "size": [
+        9,
+        11
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_14.png",
+      "category": "debris",
+      "size": [
+        12,
+        10
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "debris_item_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/debris/debris_item_15.png",
+      "category": "debris",
+      "size": [
+        11,
+        6
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "none",
+      "ac_bonus": 0,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0,
+      "difficult_terrain": true
+    },
+    "prop_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/props/prop_02.png",
+      "category": "props",
+      "size": [
+        17,
+        13
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "bush_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_02.png",
+      "category": "vegetation",
+      "size": [
+        39,
+        32
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "prop_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/props/prop_03.png",
+      "category": "props",
+      "size": [
+        17,
+        19
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": false,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_02.png",
+      "category": "architecture",
+      "size": [
+        61,
+        54
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_03.png",
+      "category": "architecture",
+      "size": [
+        87,
+        56
+      ],
+      "footprint": [
+        5,
+        4
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_05.png",
+      "category": "architecture",
+      "size": [
+        39,
+        96
+      ],
+      "footprint": [
+        2,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_06.png",
+      "category": "architecture",
+      "size": [
+        84,
+        73
+      ],
+      "footprint": [
+        5,
+        5
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_03.png",
+      "category": "vegetation",
+      "size": [
+        47,
+        45
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "bush_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_03.png",
+      "category": "vegetation",
+      "size": [
+        48,
+        38
+      ],
+      "footprint": [
+        3,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "bush_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_04.png",
+      "category": "vegetation",
+      "size": [
+        37,
+        36
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "bush_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_05.png",
+      "category": "vegetation",
+      "size": [
+        38,
+        37
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "pillar_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_04.png",
+      "category": "architecture",
+      "size": [
+        24,
+        91
+      ],
+      "footprint": [
+        2,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_05.png",
+      "category": "architecture",
+      "size": [
+        116,
+        160
+      ],
+      "footprint": [
+        7,
+        10
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "crate_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_01.png",
+      "category": "containers",
+      "size": [
+        17,
+        18
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "arch_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_08.png",
+      "category": "architecture",
+      "size": [
+        92,
+        61
+      ],
+      "footprint": [
+        6,
+        4
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_11.png",
+      "category": "architecture",
+      "size": [
+        43,
+        93
+      ],
+      "footprint": [
+        3,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_12.png",
+      "category": "architecture",
+      "size": [
+        43,
+        92
+      ],
+      "footprint": [
+        3,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_14": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_14.png",
+      "category": "architecture",
+      "size": [
+        44,
+        45
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "crate_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_02.png",
+      "category": "containers",
+      "size": [
+        35,
+        28
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "crate_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/crate_03.png",
+      "category": "containers",
+      "size": [
+        26,
+        31
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "wall_15": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/wall_15.png",
+      "category": "architecture",
+      "size": [
+        212,
+        92
+      ],
+      "footprint": [
+        13,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "wall_16": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/wall_16.png",
+      "category": "architecture",
+      "size": [
+        211,
+        103
+      ],
+      "footprint": [
+        13,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_17": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_17.png",
+      "category": "architecture",
+      "size": [
+        141,
+        92
+      ],
+      "footprint": [
+        9,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_04.png",
+      "category": "vegetation",
+      "size": [
+        96,
+        114
+      ],
+      "footprint": [
+        6,
+        7
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_05.png",
+      "category": "vegetation",
+      "size": [
+        91,
+        103
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "arch_18": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_18.png",
+      "category": "architecture",
+      "size": [
+        96,
+        92
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_19": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_19.png",
+      "category": "architecture",
+      "size": [
+        94,
+        103
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_20": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_20.png",
+      "category": "architecture",
+      "size": [
+        37,
+        45
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_21": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_21.png",
+      "category": "architecture",
+      "size": [
+        34,
+        41
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_22": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_22.png",
+      "category": "architecture",
+      "size": [
+        37,
+        44
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_23": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_23.png",
+      "category": "architecture",
+      "size": [
+        38,
+        39
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_24": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_24.png",
+      "category": "architecture",
+      "size": [
+        39,
+        96
+      ],
+      "footprint": [
+        2,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_25": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_25.png",
+      "category": "architecture",
+      "size": [
+        39,
+        41
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_06.png",
+      "category": "vegetation",
+      "size": [
+        98,
+        114
+      ],
+      "footprint": [
+        6,
+        7
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "arch_24": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_24.png",
+      "category": "architecture",
+      "size": [
+        37,
+        44
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_26": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_26.png",
+      "category": "architecture",
+      "size": [
+        42,
+        94
+      ],
+      "footprint": [
+        3,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_27": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_27.png",
+      "category": "architecture",
+      "size": [
+        56,
+        95
+      ],
+      "footprint": [
+        4,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_28": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_28.png",
+      "category": "architecture",
+      "size": [
+        52,
+        54
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_07.png",
+      "category": "vegetation",
+      "size": [
+        94,
+        100
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_08.png",
+      "category": "vegetation",
+      "size": [
+        119,
+        117
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_09.png",
+      "category": "vegetation",
+      "size": [
+        57,
+        78
+      ],
+      "footprint": [
+        4,
+        5
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_10.png",
+      "category": "vegetation",
+      "size": [
+        57,
+        43
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_11": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_11.png",
+      "category": "vegetation",
+      "size": [
+        111,
+        113
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "tree_12": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_12.png",
+      "category": "vegetation",
+      "size": [
+        38,
+        41
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "arch_29": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_29.png",
+      "category": "architecture",
+      "size": [
+        99,
+        85
+      ],
+      "footprint": [
+        6,
+        5
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_30": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_30.png",
+      "category": "architecture",
+      "size": [
+        88,
+        91
+      ],
+      "footprint": [
+        6,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_31": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_31.png",
+      "category": "architecture",
+      "size": [
+        123,
+        247
+      ],
+      "footprint": [
+        8,
+        15
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_32": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_32.png",
+      "category": "architecture",
+      "size": [
+        96,
+        84
+      ],
+      "footprint": [
+        6,
+        5
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_33": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_33.png",
+      "category": "architecture",
+      "size": [
+        86,
+        90
+      ],
+      "footprint": [
+        5,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_34": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_34.png",
+      "category": "architecture",
+      "size": [
+        86,
+        88
+      ],
+      "footprint": [
+        5,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_35": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_35.png",
+      "category": "architecture",
+      "size": [
+        104,
+        186
+      ],
+      "footprint": [
+        6,
+        12
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_36": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_36.png",
+      "category": "architecture",
+      "size": [
+        139,
+        118
+      ],
+      "footprint": [
+        9,
+        7
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "pillar_37": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/pillar_37.png",
+      "category": "architecture",
+      "size": [
+        39,
+        96
+      ],
+      "footprint": [
+        2,
+        6
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "arch_38": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/architecture/arch_38.png",
+      "category": "architecture",
+      "size": [
+        107,
+        169
+      ],
+      "footprint": [
+        7,
+        11
+      ],
+      "cover": "three_quarters",
+      "ac_bonus": 5,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": false,
+      "hp": 0
+    },
+    "tree_13": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/tree_13.png",
+      "category": "vegetation",
+      "size": [
+        51,
+        48
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "bush_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_06.png",
+      "category": "vegetation",
+      "size": [
+        31,
+        27
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    },
+    "char_061411_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/char_061411_01.png",
+      "category": "containers",
+      "size": [
+        39,
+        52
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "char_061411_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/char_061411_02.png",
+      "category": "containers",
+      "size": [
+        97,
+        65
+      ],
+      "footprint": [
+        6,
+        4
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "char_061411_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/containers/char_061411_03.png",
+      "category": "containers",
+      "size": [
+        41,
+        51
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "none",
+      "blocks_movement": true,
+      "destructible": true,
+      "hp": 20
+    },
+    "bush_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/props/vegetation/bush_07.png",
+      "category": "vegetation",
+      "size": [
+        22,
+        22
+      ],
+      "footprint": [
+        1,
+        1
+      ],
+      "cover": "half",
+      "ac_bonus": 2,
+      "obscurement": "lightly_obscured",
+      "blocks_movement": false,
+      "destructible": true,
+      "hp": 15
+    }
+  },
+  "effects": {
+    "purple_vortex_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/purple_vortex_01.png",
+      "type": "spell_area",
+      "dominant_hue": "purple",
+      "size": [
+        70,
+        74
+      ]
+    },
+    "purple_vortex_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/purple_vortex_02.png",
+      "type": "spell_area",
+      "dominant_hue": "purple",
+      "size": [
+        36,
+        34
+      ]
+    },
+    "green_vortex_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/green_vortex_03.png",
+      "type": "spell_area",
+      "dominant_hue": "green",
+      "size": [
+        39,
+        32
+      ]
+    },
+    "red_effect_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_effect_04.png",
+      "type": "ambient",
+      "dominant_hue": "red",
+      "size": [
+        19,
+        18
+      ]
+    },
+    "red_sparkle_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_sparkle_05.png",
+      "type": "particle",
+      "dominant_hue": "red",
+      "size": [
+        9,
+        9
+      ]
+    },
+    "orange_sparkle_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/orange_sparkle_06.png",
+      "type": "particle",
+      "dominant_hue": "orange",
+      "size": [
+        6,
+        6
+      ]
+    },
+    "white_effect_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/white_effect_07.png",
+      "type": "ambient",
+      "dominant_hue": "white",
+      "size": [
+        16,
+        15
+      ]
+    },
+    "orange_effect_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/orange_effect_08.png",
+      "type": "ambient",
+      "dominant_hue": "orange",
+      "size": [
+        17,
+        18
+      ]
+    },
+    "green_vortex_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/green_vortex_01.png",
+      "type": "spell_area",
+      "dominant_hue": "green",
+      "size": [
+        65,
+        66
+      ]
+    },
+    "red_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "red",
+      "size": [
+        19,
+        18
+      ]
+    },
+    "orange_sparkle_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/orange_sparkle_01.png",
+      "type": "particle",
+      "dominant_hue": "orange",
+      "size": [
+        9,
+        9
+      ]
+    },
+    "white_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/white_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "white",
+      "size": [
+        16,
+        15
+      ]
+    },
+    "orange_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/orange_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "orange",
+      "size": [
+        17,
+        18
+      ]
+    },
+    "red_vortex_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_01.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        37,
+        45
+      ]
+    },
+    "red_vortex_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_02.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        34,
+        41
+      ]
+    },
+    "red_vortex_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_03.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        37,
+        44
+      ]
+    },
+    "red_vortex_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_04.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        38,
+        39
+      ]
+    },
+    "red_vortex_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_05.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        37,
+        45
+      ]
+    },
+    "red_vortex_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_06.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        39,
+        41
+      ]
+    },
+    "red_vortex_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_07.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        42,
+        52
+      ]
+    },
+    "red_vortex_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_08.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        33,
+        40
+      ]
+    },
+    "red_vortex_09": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_09.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        56,
+        97
+      ]
+    },
+    "red_vortex_10": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/red_vortex_10.png",
+      "type": "spell_area",
+      "dominant_hue": "red",
+      "size": [
+        52,
+        54
+      ]
+    },
+    "yellow_vortex_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_01.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        96,
+        114
+      ]
+    },
+    "yellow_vortex_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_02.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        91,
+        105
+      ]
+    },
+    "yellow_vortex_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_03.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        98,
+        115
+      ]
+    },
+    "yellow_vortex_04": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_04.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        94,
+        100
+      ]
+    },
+    "yellow_vortex_05": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_05.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        119,
+        119
+      ]
+    },
+    "yellow_vortex_06": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_06.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        57,
+        78
+      ]
+    },
+    "green_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/green_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "green",
+      "size": [
+        19,
+        20
+      ]
+    },
+    "yellow_vortex_07": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_07.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        111,
+        113
+      ]
+    },
+    "green_vortex_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/green_vortex_02.png",
+      "type": "spell_area",
+      "dominant_hue": "green",
+      "size": [
+        48,
+        46
+      ]
+    },
+    "yellow_vortex_08": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_vortex_08.png",
+      "type": "spell_area",
+      "dominant_hue": "yellow",
+      "size": [
+        33,
+        33
+      ]
+    },
+    "yellow_sparkle_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_sparkle_01.png",
+      "type": "particle",
+      "dominant_hue": "yellow",
+      "size": [
+        10,
+        11
+      ]
+    },
+    "yellow_sparkle_02": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_sparkle_02.png",
+      "type": "particle",
+      "dominant_hue": "yellow",
+      "size": [
+        11,
+        8
+      ]
+    },
+    "yellow_sparkle_03": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/yellow_sparkle_03.png",
+      "type": "particle",
+      "dominant_hue": "yellow",
+      "size": [
+        11,
+        11
+      ]
+    },
+    "purple_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/purple_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "purple",
+      "size": [
+        17,
+        12
+      ]
+    },
+    "cyan_effect_01": {
+      "texture": "/home/jetson/team-teamwork-dnd/assets/effects/cyan_effect_01.png",
+      "type": "ambient",
+      "dominant_hue": "cyan",
+      "size": [
+        15,
+        18
+      ]
+    }
+  }
+}

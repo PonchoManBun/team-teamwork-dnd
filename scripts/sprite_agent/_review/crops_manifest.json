@@ -1,0 +1,3094 @@
+{
+  "batch": "batch-2",
+  "source_images": 16,
+  "total_crops": 147,
+  "crops": [
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_001.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "gravel_tile_01",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_002.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "gravel_tile_02",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_003.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "gravel_tile_03",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_004.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "gravel_tile_04",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_005.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "rubble_tile_01",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_006.png",
+      "bbox": [
+        0,
+        0,
+        49,
+        47
+      ],
+      "size": [
+        49,
+        47
+      ],
+      "auto_name": "gravel_tile_05",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_007.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "gravel_tile_06",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_008.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "gravel_tile_07",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_009.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "gravel_tile_08",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_010",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_010.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_02",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_011",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_011.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "gravel_tile_09",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_012",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_012.png",
+      "bbox": [
+        0,
+        0,
+        49,
+        46
+      ],
+      "size": [
+        49,
+        46
+      ],
+      "auto_name": "rubble_tile_03",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_013",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_013.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "gravel_tile_10",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_014",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_014.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_04",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_015",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_015.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_05",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_016",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_016.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_06",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_017",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_017.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_07",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_018",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_018.png",
+      "bbox": [
+        0,
+        0,
+        49,
+        46
+      ],
+      "size": [
+        49,
+        46
+      ],
+      "auto_name": "gravel_tile_11",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_019",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_019.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "gravel_tile_12",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_020",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_020.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "gravel_tile_13",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_021",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_021.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "gravel_tile_14",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_022",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_022.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "rubble_tile_08",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_023",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_023.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "rubble_tile_09",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_024",
+      "source_file": "Screenshot from 2026-03-20 06-13-21.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-21/crop_024.png",
+      "bbox": [
+        0,
+        0,
+        49,
+        48
+      ],
+      "size": [
+        49,
+        48
+      ],
+      "auto_name": "gravel_tile_15",
+      "auto_group": "gravel",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_001.png",
+      "bbox": [
+        0,
+        0,
+        46,
+        48
+      ],
+      "size": [
+        46,
+        48
+      ],
+      "auto_name": "rubble_tile_10",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_002.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "rubble_tile_11",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_003.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "rubble_tile_12",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_004.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "rubble_tile_13",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_005.png",
+      "bbox": [
+        0,
+        0,
+        45,
+        48
+      ],
+      "size": [
+        45,
+        48
+      ],
+      "auto_name": "clay_tile_01",
+      "auto_group": "clay",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_006.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        48
+      ],
+      "size": [
+        44,
+        48
+      ],
+      "auto_name": "clay_tile_02",
+      "auto_group": "clay",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_007.png",
+      "bbox": [
+        0,
+        0,
+        46,
+        46
+      ],
+      "size": [
+        46,
+        46
+      ],
+      "auto_name": "rubble_tile_14",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_008.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_15",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_009.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "rubble_tile_16",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_010",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_010.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        46
+      ],
+      "size": [
+        44,
+        46
+      ],
+      "auto_name": "clay_tile_03",
+      "auto_group": "clay",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_011",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_011.png",
+      "bbox": [
+        0,
+        0,
+        45,
+        46
+      ],
+      "size": [
+        45,
+        46
+      ],
+      "auto_name": "clay_tile_04",
+      "auto_group": "clay",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_012",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_012.png",
+      "bbox": [
+        0,
+        0,
+        46,
+        47
+      ],
+      "size": [
+        46,
+        47
+      ],
+      "auto_name": "rubble_tile_17",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_013",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_013.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "rubble_tile_18",
+      "auto_group": "rubble",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_014",
+      "source_file": "Screenshot from 2026-03-20 06-13-26.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-26/crop_014.png",
+      "bbox": [
+        0,
+        0,
+        44,
+        47
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "auto_name": "clay_tile_05",
+      "auto_group": "clay",
+      "auto_category": "terrain",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_001.png",
+      "bbox": [
+        8,
+        76,
+        68,
+        57
+      ],
+      "size": [
+        68,
+        57
+      ],
+      "auto_name": "char_061038_01",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_002.png",
+      "bbox": [
+        8,
+        212,
+        49,
+        57
+      ],
+      "size": [
+        49,
+        57
+      ],
+      "auto_name": "char_061038_02",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_003.png",
+      "bbox": [
+        17,
+        8,
+        34,
+        58
+      ],
+      "size": [
+        34,
+        58
+      ],
+      "auto_name": "char_061038_03",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_004.png",
+      "bbox": [
+        17,
+        152,
+        34,
+        49
+      ],
+      "size": [
+        34,
+        49
+      ],
+      "auto_name": "char_061038_04",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_005.png",
+      "bbox": [
+        80,
+        76,
+        44,
+        57
+      ],
+      "size": [
+        44,
+        57
+      ],
+      "auto_name": "char_061038_05",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_006.png",
+      "bbox": [
+        80,
+        213,
+        44,
+        56
+      ],
+      "size": [
+        44,
+        56
+      ],
+      "auto_name": "char_061038_06",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_007.png",
+      "bbox": [
+        81,
+        9,
+        43,
+        57
+      ],
+      "size": [
+        43,
+        57
+      ],
+      "auto_name": "char_061038_07",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_008.png",
+      "bbox": [
+        81,
+        145,
+        48,
+        56
+      ],
+      "size": [
+        48,
+        56
+      ],
+      "auto_name": "char_061038_08",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_009.png",
+      "bbox": [
+        144,
+        7,
+        54,
+        59
+      ],
+      "size": [
+        54,
+        59
+      ],
+      "auto_name": "char_061038_09",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_010",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_010.png",
+      "bbox": [
+        145,
+        208,
+        54,
+        61
+      ],
+      "size": [
+        54,
+        61
+      ],
+      "auto_name": "char_061038_10",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_011",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_011.png",
+      "bbox": [
+        146,
+        143,
+        54,
+        58
+      ],
+      "size": [
+        54,
+        58
+      ],
+      "auto_name": "char_061038_11",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_012",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_012.png",
+      "bbox": [
+        149,
+        77,
+        60,
+        56
+      ],
+      "size": [
+        60,
+        56
+      ],
+      "auto_name": "char_061038_12",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_013",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_013.png",
+      "bbox": [
+        214,
+        141,
+        53,
+        60
+      ],
+      "size": [
+        53,
+        60
+      ],
+      "auto_name": "char_061038_13",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_014",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_014.png",
+      "bbox": [
+        219,
+        79,
+        65,
+        54
+      ],
+      "size": [
+        65,
+        54
+      ],
+      "auto_name": "char_061038_14",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_015",
+      "source_file": "Screenshot from 2026-03-20 06-10-38.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-38/crop_015.png",
+      "bbox": [
+        221,
+        8,
+        46,
+        58
+      ],
+      "size": [
+        46,
+        58
+      ],
+      "auto_name": "char_061038_15",
+      "auto_group": "char_061038",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-10-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-58/crop_001.png",
+      "bbox": [
+        7,
+        8,
+        51,
+        50
+      ],
+      "size": [
+        51,
+        50
+      ],
+      "auto_name": "char_061058_01",
+      "auto_group": "char_061058",
+      "auto_category": "character",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-10-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-58/crop_002.png",
+      "bbox": [
+        75,
+        2,
+        52,
+        57
+      ],
+      "size": [
+        52,
+        57
+      ],
+      "auto_name": "char_061058_02",
+      "auto_group": "char_061058",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-10-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-10-58/crop_003.png",
+      "bbox": [
+        141,
+        7,
+        61,
+        52
+      ],
+      "size": [
+        61,
+        52
+      ],
+      "auto_name": "char_061058_03",
+      "auto_group": "char_061058",
+      "auto_category": "character",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-11-08.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-08/crop_001.png",
+      "bbox": [
+        6,
+        67,
+        55,
+        62
+      ],
+      "size": [
+        55,
+        62
+      ],
+      "auto_name": "char_061108_01",
+      "auto_group": "char_061108",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-11-08.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-08/crop_002.png",
+      "bbox": [
+        8,
+        135,
+        53,
+        62
+      ],
+      "size": [
+        53,
+        62
+      ],
+      "auto_name": "char_061108_02",
+      "auto_group": "char_061108",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-11-08.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-08/crop_003.png",
+      "bbox": [
+        18,
+        2,
+        41,
+        59
+      ],
+      "size": [
+        41,
+        59
+      ],
+      "auto_name": "char_061108_03",
+      "auto_group": "char_061108",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_001.png",
+      "bbox": [
+        12,
+        7,
+        83,
+        89
+      ],
+      "size": [
+        83,
+        89
+      ],
+      "auto_name": "char_061234_01",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_002.png",
+      "bbox": [
+        14,
+        109,
+        95,
+        81
+      ],
+      "size": [
+        95,
+        81
+      ],
+      "auto_name": "char_061234_02",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_003.png",
+      "bbox": [
+        14,
+        203,
+        74,
+        80
+      ],
+      "size": [
+        74,
+        80
+      ],
+      "auto_name": "char_061234_03",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_004.png",
+      "bbox": [
+        104,
+        195,
+        51,
+        72
+      ],
+      "size": [
+        51,
+        72
+      ],
+      "auto_name": "char_061234_04",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_005.png",
+      "bbox": [
+        109,
+        14,
+        94,
+        81
+      ],
+      "size": [
+        94,
+        81
+      ],
+      "auto_name": "char_061234_05",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_006.png",
+      "bbox": [
+        115,
+        272,
+        74,
+        83
+      ],
+      "size": [
+        74,
+        83
+      ],
+      "auto_name": "char_061234_06",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_007.png",
+      "bbox": [
+        127,
+        112,
+        50,
+        78
+      ],
+      "size": [
+        50,
+        78
+      ],
+      "auto_name": "char_061234_07",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-12-34.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-34/crop_008.png",
+      "bbox": [
+        159,
+        189,
+        57,
+        57
+      ],
+      "size": [
+        57,
+        57
+      ],
+      "auto_name": "char_061234_08",
+      "auto_group": "char_061234",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_001.png",
+      "bbox": [
+        10,
+        11,
+        39,
+        63
+      ],
+      "size": [
+        39,
+        63
+      ],
+      "auto_name": "char_061344_01",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_002.png",
+      "bbox": [
+        12,
+        91,
+        65,
+        63
+      ],
+      "size": [
+        65,
+        63
+      ],
+      "auto_name": "char_061344_02",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_003.png",
+      "bbox": [
+        75,
+        12,
+        48,
+        61
+      ],
+      "size": [
+        48,
+        61
+      ],
+      "auto_name": "char_061344_03",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_004.png",
+      "bbox": [
+        79,
+        92,
+        40,
+        61
+      ],
+      "size": [
+        40,
+        61
+      ],
+      "auto_name": "char_061344_04",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_005.png",
+      "bbox": [
+        142,
+        11,
+        50,
+        64
+      ],
+      "size": [
+        50,
+        64
+      ],
+      "auto_name": "char_061344_05",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-13-44.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-44/crop_006.png",
+      "bbox": [
+        143,
+        91,
+        58,
+        65
+      ],
+      "size": [
+        58,
+        65
+      ],
+      "auto_name": "char_061344_06",
+      "auto_group": "char_061344",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-13-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-58/crop_001.png",
+      "bbox": [
+        4,
+        3,
+        79,
+        81
+      ],
+      "size": [
+        79,
+        81
+      ],
+      "auto_name": "char_061358_01",
+      "auto_group": "char_061358",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-13-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-58/crop_002.png",
+      "bbox": [
+        93,
+        2,
+        76,
+        82
+      ],
+      "size": [
+        76,
+        82
+      ],
+      "auto_name": "char_061358_02",
+      "auto_group": "char_061358",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-13-58.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-13-58/crop_003.png",
+      "bbox": [
+        181,
+        3,
+        44,
+        81
+      ],
+      "size": [
+        44,
+        81
+      ],
+      "auto_name": "char_061358_03",
+      "auto_group": "char_061358",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-14-11.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-11/crop_001.png",
+      "bbox": [
+        9,
+        17,
+        39,
+        52
+      ],
+      "size": [
+        39,
+        52
+      ],
+      "auto_name": "char_061411_01",
+      "auto_group": "char_061411",
+      "auto_category": "containers",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-14-11.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-11/crop_002.png",
+      "bbox": [
+        65,
+        5,
+        97,
+        65
+      ],
+      "size": [
+        97,
+        65
+      ],
+      "auto_name": "char_061411_02",
+      "auto_group": "char_061411",
+      "auto_category": "containers",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-14-11.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-11/crop_003.png",
+      "bbox": [
+        180,
+        18,
+        41,
+        51
+      ],
+      "size": [
+        41,
+        51
+      ],
+      "auto_name": "char_061411_03",
+      "auto_group": "char_061411",
+      "auto_category": "containers",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_001.png",
+      "bbox": [
+        5,
+        7,
+        127,
+        156
+      ],
+      "size": [
+        127,
+        156
+      ],
+      "auto_name": "arch_01",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_002.png",
+      "bbox": [
+        139,
+        7,
+        61,
+        54
+      ],
+      "size": [
+        61,
+        54
+      ],
+      "auto_name": "arch_02",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_003.png",
+      "bbox": [
+        142,
+        107,
+        87,
+        56
+      ],
+      "size": [
+        87,
+        56
+      ],
+      "auto_name": "arch_03",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_004.png",
+      "bbox": [
+        205,
+        7,
+        24,
+        91
+      ],
+      "size": [
+        24,
+        91
+      ],
+      "auto_name": "pillar_04",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_005.png",
+      "bbox": [
+        241,
+        3,
+        116,
+        160
+      ],
+      "size": [
+        116,
+        160
+      ],
+      "auto_name": "arch_05",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_006.png",
+      "bbox": [
+        252,
+        144,
+        17,
+        18
+      ],
+      "size": [
+        17,
+        18
+      ],
+      "auto_name": "crate_01",
+      "auto_group": "containers",
+      "auto_category": "containers",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_007.png",
+      "bbox": [
+        312,
+        137,
+        35,
+        28
+      ],
+      "size": [
+        35,
+        28
+      ],
+      "auto_name": "crate_02",
+      "auto_group": "containers",
+      "auto_category": "containers",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_008.png",
+      "bbox": [
+        365,
+        2,
+        84,
+        73
+      ],
+      "size": [
+        84,
+        73
+      ],
+      "auto_name": "arch_06",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-11-38.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-38/crop_009.png",
+      "bbox": [
+        365,
+        101,
+        91,
+        60
+      ],
+      "size": [
+        91,
+        60
+      ],
+      "auto_name": "arch_07",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_001.png",
+      "bbox": [
+        4,
+        6,
+        86,
+        92
+      ],
+      "size": [
+        86,
+        92
+      ],
+      "auto_name": "arch_08",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_002.png",
+      "bbox": [
+        4,
+        108,
+        86,
+        104
+      ],
+      "size": [
+        86,
+        104
+      ],
+      "auto_name": "arch_09",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_003.png",
+      "bbox": [
+        101,
+        6,
+        43,
+        92
+      ],
+      "size": [
+        43,
+        92
+      ],
+      "auto_name": "pillar_10",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_004.png",
+      "bbox": [
+        102,
+        121,
+        42,
+        91
+      ],
+      "size": [
+        42,
+        91
+      ],
+      "auto_name": "pillar_11",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_005.png",
+      "bbox": [
+        155,
+        6,
+        42,
+        45
+      ],
+      "size": [
+        42,
+        45
+      ],
+      "auto_name": "arch_12",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_006.png",
+      "bbox": [
+        155,
+        121,
+        42,
+        44
+      ],
+      "size": [
+        42,
+        44
+      ],
+      "auto_name": "arch_13",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_007.png",
+      "bbox": [
+        171,
+        180,
+        26,
+        32
+      ],
+      "size": [
+        26,
+        32
+      ],
+      "auto_name": "barrel_03",
+      "auto_group": "containers",
+      "auto_category": "terrain",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_008.png",
+      "bbox": [
+        173,
+        67,
+        24,
+        31
+      ],
+      "size": [
+        24,
+        31
+      ],
+      "auto_name": "barrel_04",
+      "auto_group": "containers",
+      "auto_category": "terrain",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_009.png",
+      "bbox": [
+        212,
+        6,
+        211,
+        91
+      ],
+      "size": [
+        211,
+        91
+      ],
+      "auto_name": "wall_14",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_010",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_010.png",
+      "bbox": [
+        212,
+        108,
+        211,
+        103
+      ],
+      "size": [
+        211,
+        103
+      ],
+      "auto_name": "wall_15",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_011",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_011.png",
+      "bbox": [
+        433,
+        6,
+        139,
+        91
+      ],
+      "size": [
+        139,
+        91
+      ],
+      "auto_name": "arch_16",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_012",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_012.png",
+      "bbox": [
+        433,
+        108,
+        89,
+        103
+      ],
+      "size": [
+        89,
+        103
+      ],
+      "auto_name": "tree_01",
+      "auto_group": "tree",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_013",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_013.png",
+      "bbox": [
+        532,
+        113,
+        47,
+        46
+      ],
+      "size": [
+        47,
+        46
+      ],
+      "auto_name": "tree_02",
+      "auto_group": "tree",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_014",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_014.png",
+      "bbox": [
+        533,
+        167,
+        46,
+        44
+      ],
+      "size": [
+        46,
+        44
+      ],
+      "auto_name": "tree_03",
+      "auto_group": "tree",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_015",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_015.png",
+      "bbox": [
+        594,
+        6,
+        95,
+        91
+      ],
+      "size": [
+        95,
+        91
+      ],
+      "auto_name": "arch_17",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_016",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_016.png",
+      "bbox": [
+        595,
+        108,
+        50,
+        103
+      ],
+      "size": [
+        50,
+        103
+      ],
+      "auto_name": "pillar_18",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_017",
+      "source_file": "Screenshot from 2026-03-20 06-11-55.png",
+      "source_type": "terrain",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-55/crop_017.png",
+      "bbox": [
+        645,
+        108,
+        44,
+        103
+      ],
+      "size": [
+        44,
+        103
+      ],
+      "auto_name": "pillar_19",
+      "auto_group": "architecture",
+      "auto_category": "terrain",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_001.png",
+      "bbox": [
+        6,
+        6,
+        37,
+        45
+      ],
+      "size": [
+        37,
+        45
+      ],
+      "auto_name": "arch_20",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_002.png",
+      "bbox": [
+        7,
+        56,
+        34,
+        41
+      ],
+      "size": [
+        34,
+        41
+      ],
+      "auto_name": "arch_21",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_003.png",
+      "bbox": [
+        53,
+        6,
+        37,
+        44
+      ],
+      "size": [
+        37,
+        44
+      ],
+      "auto_name": "arch_22",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_004.png",
+      "bbox": [
+        53,
+        59,
+        38,
+        39
+      ],
+      "size": [
+        38,
+        39
+      ],
+      "auto_name": "arch_23",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_005.png",
+      "bbox": [
+        101,
+        6,
+        37,
+        44
+      ],
+      "size": [
+        37,
+        44
+      ],
+      "auto_name": "arch_24",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_006.png",
+      "bbox": [
+        102,
+        56,
+        39,
+        41
+      ],
+      "size": [
+        39,
+        41
+      ],
+      "auto_name": "arch_25",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_007.png",
+      "bbox": [
+        156,
+        3,
+        42,
+        94
+      ],
+      "size": [
+        42,
+        94
+      ],
+      "auto_name": "pillar_26",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_008.png",
+      "bbox": [
+        214,
+        2,
+        56,
+        95
+      ],
+      "size": [
+        56,
+        95
+      ],
+      "auto_name": "arch_27",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-12-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-02/crop_009.png",
+      "bbox": [
+        279,
+        45,
+        52,
+        54
+      ],
+      "size": [
+        52,
+        54
+      ],
+      "auto_name": "arch_28",
+      "auto_group": "architecture",
+      "auto_category": "architecture",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_001.png",
+      "bbox": [
+        9,
+        2,
+        96,
+        114
+      ],
+      "size": [
+        96,
+        114
+      ],
+      "auto_name": "tree_04",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_002.png",
+      "bbox": [
+        12,
+        122,
+        91,
+        103
+      ],
+      "size": [
+        91,
+        103
+      ],
+      "auto_name": "tree_05",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_003.png",
+      "bbox": [
+        121,
+        2,
+        98,
+        114
+      ],
+      "size": [
+        98,
+        114
+      ],
+      "auto_name": "tree_06",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_004.png",
+      "bbox": [
+        124,
+        125,
+        94,
+        100
+      ],
+      "size": [
+        94,
+        100
+      ],
+      "auto_name": "tree_07",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_005.png",
+      "bbox": [
+        234,
+        2,
+        119,
+        117
+      ],
+      "size": [
+        119,
+        117
+      ],
+      "auto_name": "tree_08",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_006.png",
+      "bbox": [
+        240,
+        139,
+        57,
+        78
+      ],
+      "size": [
+        57,
+        78
+      ],
+      "auto_name": "tree_09",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_007.png",
+      "bbox": [
+        311,
+        133,
+        57,
+        43
+      ],
+      "size": [
+        57,
+        43
+      ],
+      "auto_name": "tree_10",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_008",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_008.png",
+      "bbox": [
+        320,
+        186,
+        38,
+        30
+      ],
+      "size": [
+        38,
+        30
+      ],
+      "auto_name": "bush_01",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_009",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_009.png",
+      "bbox": [
+        370,
+        3,
+        111,
+        113
+      ],
+      "size": [
+        111,
+        113
+      ],
+      "auto_name": "tree_11",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_010",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_010.png",
+      "bbox": [
+        382,
+        132,
+        38,
+        41
+      ],
+      "size": [
+        38,
+        41
+      ],
+      "auto_name": "tree_12",
+      "auto_group": "tree",
+      "auto_category": "vegetation",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_011",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_011.png",
+      "bbox": [
+        384,
+        183,
+        33,
+        33
+      ],
+      "size": [
+        33,
+        33
+      ],
+      "auto_name": "crate_05",
+      "auto_group": "containers",
+      "auto_category": "containers",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_012",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_012.png",
+      "bbox": [
+        433,
+        139,
+        39,
+        32
+      ],
+      "size": [
+        39,
+        32
+      ],
+      "auto_name": "bush_02",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_013",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_013.png",
+      "bbox": [
+        440,
+        187,
+        10,
+        11
+      ],
+      "size": [
+        10,
+        11
+      ],
+      "auto_name": "debris_item_01",
+      "auto_group": "debris",
+      "auto_category": "debris",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_014",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_014.png",
+      "bbox": [
+        445,
+        203,
+        11,
+        8
+      ],
+      "size": [
+        11,
+        8
+      ],
+      "auto_name": "debris_item_02",
+      "auto_group": "debris",
+      "auto_category": "debris",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_015",
+      "source_file": "Screenshot from 2026-03-20 06-12-07.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-07/crop_015.png",
+      "bbox": [
+        455,
+        194,
+        11,
+        10
+      ],
+      "size": [
+        11,
+        10
+      ],
+      "auto_name": "debris_item_03",
+      "auto_group": "debris",
+      "auto_category": "debris",
+      "size_class": "small",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_001.png",
+      "bbox": [
+        2,
+        17,
+        84,
+        89
+      ],
+      "size": [
+        84,
+        89
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_002.png",
+      "bbox": [
+        4,
+        116,
+        85,
+        84
+      ],
+      "size": [
+        85,
+        84
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_003.png",
+      "bbox": [
+        86,
+        17,
+        82,
+        87
+      ],
+      "size": [
+        82,
+        87
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_004.png",
+      "bbox": [
+        96,
+        109,
+        83,
+        91
+      ],
+      "size": [
+        83,
+        91
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_005.png",
+      "bbox": [
+        174,
+        38,
+        135,
+        117
+      ],
+      "size": [
+        135,
+        117
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_006.png",
+      "bbox": [
+        315,
+        47,
+        34,
+        94
+      ],
+      "size": [
+        34,
+        94
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_007",
+      "source_file": "Screenshot from 2026-03-20 06-12-55.png",
+      "source_type": "character",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-12-55/crop_007.png",
+      "bbox": [
+        359,
+        11,
+        105,
+        153
+      ],
+      "size": [
+        105,
+        153
+      ],
+      "auto_name": "char_061255",
+      "auto_group": "char_061255",
+      "auto_category": "character",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-14-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-02/crop_001.png",
+      "bbox": [
+        2,
+        10,
+        48,
+        38
+      ],
+      "size": [
+        48,
+        38
+      ],
+      "auto_name": "bush_03",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-14-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-02/crop_002.png",
+      "bbox": [
+        60,
+        12,
+        37,
+        36
+      ],
+      "size": [
+        37,
+        36
+      ],
+      "auto_name": "bush_04",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-14-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-02/crop_003.png",
+      "bbox": [
+        104,
+        11,
+        38,
+        37
+      ],
+      "size": [
+        38,
+        37
+      ],
+      "auto_name": "bush_05",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-14-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-02/crop_004.png",
+      "bbox": [
+        152,
+        18,
+        31,
+        27
+      ],
+      "size": [
+        31,
+        27
+      ],
+      "auto_name": "bush_06",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-14-02.png",
+      "source_type": "props",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-14-02/crop_005.png",
+      "bbox": [
+        196,
+        22,
+        22,
+        22
+      ],
+      "size": [
+        22,
+        22
+      ],
+      "auto_name": "bush_07",
+      "auto_group": "bush",
+      "auto_category": "vegetation",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_001",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_001.png",
+      "bbox": [
+        3,
+        6,
+        70,
+        74
+      ],
+      "size": [
+        70,
+        74
+      ],
+      "auto_name": "purple_vortex_01",
+      "auto_group": "purple_vortex",
+      "auto_category": "spell_area",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_002",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_002.png",
+      "bbox": [
+        97,
+        14,
+        65,
+        66
+      ],
+      "size": [
+        65,
+        66
+      ],
+      "auto_name": "green_vortex_01",
+      "auto_group": "green_vortex",
+      "auto_category": "spell_area",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_003",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_003.png",
+      "bbox": [
+        198,
+        21,
+        48,
+        46
+      ],
+      "size": [
+        48,
+        46
+      ],
+      "auto_name": "green_vortex_02",
+      "auto_group": "green_vortex",
+      "auto_category": "spell_area",
+      "size_class": "large",
+      "confirmed": false
+    },
+    {
+      "id": "crop_004",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_004.png",
+      "bbox": [
+        276,
+        22,
+        17,
+        12
+      ],
+      "size": [
+        17,
+        12
+      ],
+      "auto_name": "purple_effect_01",
+      "auto_group": "purple_effect",
+      "auto_category": "ambient",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_005",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_005.png",
+      "bbox": [
+        279,
+        49,
+        15,
+        18
+      ],
+      "size": [
+        15,
+        18
+      ],
+      "auto_name": "cyan_effect_01",
+      "auto_group": "cyan_effect",
+      "auto_category": "ambient",
+      "size_class": "medium",
+      "confirmed": false
+    },
+    {
+      "id": "crop_006",
+      "source_file": "Screenshot from 2026-03-20 06-11-46.png",
+      "source_type": "effects",
+      "crop_path": "/home/jetson/team-teamwork-dnd/scripts/sprite_agent/_review/crops/Screenshot from 2026-03-20 06-11-46/crop_006.png",
+      "bbox": [
+        306,
+        27,
+        19,
+        20
+      ],
+      "size": [
+        19,
+        20
+      ],
+      "auto_name": "green_effect_01",
+      "auto_group": "green_effect",
+      "auto_category": "ambient",
+      "size_class": "medium",
+      "confirmed": false
+    }
+  ]
+}

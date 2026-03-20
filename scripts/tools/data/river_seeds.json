@@ -1,0 +1,74 @@
+{
+  "description": "Hand-annotated river waypoints for major Sword Coast rivers. Pixel coordinates relative to content bounds (174,183)-(10020,6435) of HighRes (with Saltmarsh).jpg.",
+  "rivers": [
+    {
+      "name": "River Dessarin",
+      "importance": 5,
+      "waypoints": [
+        {"pixel_x": 5200, "pixel_y": 2050, "label": "Star Mounts source"},
+        {"pixel_x": 4500, "pixel_y": 1800, "label": "near Nesmé"},
+        {"pixel_x": 4200, "pixel_y": 1720, "label": "near Yartar"},
+        {"pixel_x": 3650, "pixel_y": 2020, "label": "near Triboar"},
+        {"pixel_x": 3500, "pixel_y": 2200, "label": "Dessarin Valley"},
+        {"pixel_x": 3300, "pixel_y": 2180, "label": "near Red Larch"},
+        {"pixel_x": 2950, "pixel_y": 2300, "label": "near Amphail"},
+        {"pixel_x": 2700, "pixel_y": 2350, "label": "mouth near Waterdeep", "is_mouth": true}
+      ]
+    },
+    {
+      "name": "River Chionthar",
+      "importance": 4,
+      "waypoints": [
+        {"pixel_x": 4050, "pixel_y": 3500, "label": "near Iriaebor"},
+        {"pixel_x": 3600, "pixel_y": 3500, "label": "near Berdusk"},
+        {"pixel_x": 3350, "pixel_y": 3600, "label": "near Elturel"},
+        {"pixel_x": 3200, "pixel_y": 3650, "label": "south of Trollclaws"},
+        {"pixel_x": 2800, "pixel_y": 3750, "label": "approaching coast"},
+        {"pixel_x": 2550, "pixel_y": 3820, "label": "Baldur's Gate mouth", "is_mouth": true}
+      ]
+    },
+    {
+      "name": "River Delimbiyr",
+      "importance": 3,
+      "waypoints": [
+        {"pixel_x": 6200, "pixel_y": 1900, "label": "Graypeak Mountains source"},
+        {"pixel_x": 5500, "pixel_y": 2200, "label": "upper reaches"},
+        {"pixel_x": 4500, "pixel_y": 2650, "label": "near Loudwater"},
+        {"pixel_x": 4100, "pixel_y": 2600, "label": "Delimbiyr Vale"},
+        {"pixel_x": 3500, "pixel_y": 2600, "label": "near Secomber"},
+        {"pixel_x": 3000, "pixel_y": 2700, "label": "lower reaches", "is_mouth": true}
+      ]
+    },
+    {
+      "name": "River Surbrin",
+      "importance": 3,
+      "waypoints": [
+        {"pixel_x": 4600, "pixel_y": 700, "label": "Spine of the World source"},
+        {"pixel_x": 4550, "pixel_y": 1000, "label": "upper Surbrin"},
+        {"pixel_x": 4500, "pixel_y": 1380, "label": "near Nesmé"},
+        {"pixel_x": 4300, "pixel_y": 1700, "label": "joins Dessarin"}
+      ]
+    },
+    {
+      "name": "River Rauvin",
+      "importance": 3,
+      "waypoints": [
+        {"pixel_x": 5600, "pixel_y": 1100, "label": "Nether Mountains source"},
+        {"pixel_x": 5300, "pixel_y": 1400, "label": "Rauvin Mountains"},
+        {"pixel_x": 5120, "pixel_y": 1480, "label": "near Silverymoon"},
+        {"pixel_x": 4820, "pixel_y": 1620, "label": "near Everlund"},
+        {"pixel_x": 4500, "pixel_y": 1600, "label": "joins Surbrin near Nesmé"}
+      ]
+    },
+    {
+      "name": "River Mirar",
+      "importance": 3,
+      "waypoints": [
+        {"pixel_x": 3800, "pixel_y": 1050, "label": "near Mirabar"},
+        {"pixel_x": 3400, "pixel_y": 1100, "label": "mid Mirar"},
+        {"pixel_x": 2900, "pixel_y": 1150, "label": "lower Mirar"},
+        {"pixel_x": 2680, "pixel_y": 1180, "label": "Luskan mouth", "is_mouth": true}
+      ]
+    }
+  ]
+}

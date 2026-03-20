@@ -1,0 +1,19 @@
+art/DawnLike/
+assets/generated/
+
+# Godot cache
+.godot/
+
+# Pipeline outputs (regenerated from source)
+scripts/tools/output/
+
+# Large source images (not needed in repo)
+*.jpg
+Gemini_Generated_Image_*.png
+Screenshot from *.png
+
+# OS/editor
+.DS_Store
+*.swp
+*~
+ref/dnd-dm/

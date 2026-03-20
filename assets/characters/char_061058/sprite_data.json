@@ -1,0 +1,24 @@
+{
+  "name": "char_061058",
+  "size_class": "medium",
+  "cell_size": [
+    32,
+    48
+  ],
+  "sheet_size": [
+    64,
+    96
+  ],
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 2,
+      "fps": 4
+    },
+    "attack": {
+      "row": 1,
+      "frames": 1,
+      "fps": 4
+    }
+  }
+}

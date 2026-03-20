@@ -1,0 +1,30 @@
+{
+  "terrain": [
+    "Screenshot from 2026-03-20 06-13-21.png",
+    "Screenshot from 2026-03-20 06-13-26.png"
+  ],
+  "character": [
+    "Screenshot from 2026-03-20 06-10-38.png",
+    "Screenshot from 2026-03-20 06-10-58.png",
+    "Screenshot from 2026-03-20 06-11-08.png",
+    "Screenshot from 2026-03-20 06-12-34.png",
+    "Screenshot from 2026-03-20 06-13-44.png",
+    "Screenshot from 2026-03-20 06-13-58.png",
+    "Screenshot from 2026-03-20 06-14-11.png"
+  ],
+  "props": [
+    "Screenshot from 2026-03-20 06-11-38.png",
+    "Screenshot from 2026-03-20 06-11-55.png",
+    "Screenshot from 2026-03-20 06-12-02.png",
+    "Screenshot from 2026-03-20 06-12-07.png",
+    "Screenshot from 2026-03-20 06-12-55.png",
+    "Screenshot from 2026-03-20 06-14-02.png"
+  ],
+  "effects": [
+    "Screenshot from 2026-03-20 06-11-46.png"
+  ],
+  "debris": [],
+  "scene_ref": [
+    "battle-map-ex.jpeg"
+  ]
+}
